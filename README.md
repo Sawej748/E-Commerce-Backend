@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Backend API
+#--> E-Commerce Backend API
 
 A robust E-Commerce Backend application built using Spring Boot and MySQL. This project provides REST APIs for managing products, users, carts, and orders.
 
@@ -137,4 +137,3 @@ GitHub: https://github.com/Sawej748
 
 ---
 
-⭐ If you found this project useful, consider giving it a star.
